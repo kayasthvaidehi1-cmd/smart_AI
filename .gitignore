@@ -1,0 +1,9 @@
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+backend/smartai_backend/api_key.py
+.env
+node_modules/
+frontend/node_modules/
+frontend/dist/
